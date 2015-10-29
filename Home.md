@@ -1,7 +1,9 @@
-## Choice of interpolate, format and render
+## Design philosophy
 
-## Create custom bindings
+### Choice of interpolate, format and render
 
-## Works with checkboxes and select
+### Create custom bindings
 
-## Supported attributes and events
+### Works with checkboxes and select
+
+### Supported attributes and events
